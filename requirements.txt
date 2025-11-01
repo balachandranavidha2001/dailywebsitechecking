@@ -1,0 +1,6 @@
+gspread==6.1.2
+google-auth==2.35.0
+requests==2.32.3
+dnspython==2.7.0
+python-whois==0.9.4
+python-dateutil==2.9.0.post0
